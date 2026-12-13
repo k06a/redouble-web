@@ -1,0 +1,16 @@
+{
+  "name": "Redouble",
+  "short_name": "Redouble",
+  "description": "Only twos spawn. Every move is a point, undo is free.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F5F7FA",
+  "theme_color": "#F5F7FA",
+  "icons": [
+    { "src": "../icon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "../icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "../icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
